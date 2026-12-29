@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="156" viewBox="0 0 390 156" role="img" aria-labelledby="title desc">
+<title id="title">Distributed File System</title>
+<desc id="desc">Fault-tolerant Java storage with chunk replication, node health monitoring, SHA-256 checks and a real-time cluster dashboard.</desc>
+<rect x="0.5" y="0.5" width="389" height="155" rx="7" fill="#161b22" stroke="#30363d"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="19" y="18" width="11" height="13" rx="2" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M22 22h6M22 26h5" stroke="#7d8590" stroke-width="1.2" stroke-linecap="round"/>
+<text x="39" y="30" font-size="18" font-weight="600" fill="#58a6ff">Distributed File System</text>
+<text x="19" y="68" font-size="13.2" fill="#d0d7e2">Fault-tolerant Java storage with chunk replication,</text>
+<text x="19" y="88" font-size="13.2" fill="#d0d7e2">node health monitoring, SHA-256 checks and a</text>
+<text x="19" y="108" font-size="13.2" fill="#d0d7e2">real-time cluster dashboard.</text>
+<circle cx="24" cy="133" r="5.5" fill="#b07219"/>
+<text x="36" y="137.5" font-size="12.5" fill="#c9d1d9">Java</text>
+<g stroke="#e3b341" fill="none" stroke-width="1.6" stroke-linejoin="round" transform="translate(231,126)">
+<path d="M7 0.5 9 5.1 14 5.6 10.3 9 11.3 14 7 11.5 2.7 14 3.7 9 0 5.6 5 5.1Z"/>
+</g>
+<text x="250" y="137.5" font-size="12.5" fill="#c9d1d9">1</text>
+<g stroke="#e3b341" stroke-width="1.5" fill="none" transform="translate(280,125)">
+<circle cx="2.5" cy="3" r="2.2"/><circle cx="12.5" cy="3" r="2.2"/><circle cx="7.5" cy="13" r="2.2"/>
+<path d="M2.5 5.2v1c0 3 5 2.6 5 4.6M12.5 5.2v1c0 3-5 2.6-5 4.6"/>
+</g>
+<text x="300" y="137.5" font-size="12.5" fill="#c9d1d9">1</text>
+<path d="M359 130h10m-4-4 4 4-4 4" stroke="#7d8590" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
